@@ -1,0 +1,689 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.headsection {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    height: 15vh;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    position:fixed;
+    top: 0px;
+    width: 96%; 
+    padding: 15px;
+    z-index: 100;
+
+    
+    
+    
+}
+
+.headsection nav a{
+    font-size: 16px;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    margin: 0 22px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+
+
+.headsection nav a:hover{
+    color: #00bcd4;
+}
+
+.headsection .imagine h1{
+    
+    margin: 0 100px;
+    font-family: "Nunito", sans-serif;
+    font-weight: lighter;
+
+}
+
+.dropdown {
+        position: relative;
+        display: inline-block;
+    }
+    
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: white;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.1);
+        z-index: 1;
+    }
+    
+    .dropdown-content a {
+        color: #333;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+    }
+    
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+    
+    .dropdown-arrow {
+        font-size: 10px;
+    }
+
+     .submenu {
+        position: relative;
+    }
+
+    .submenu-content {
+        display: none;
+        position: absolute;
+        left: 100%;
+        top: 0;
+        background: white;
+        min-width: 160px;
+        box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .submenu:hover .submenu-content {
+        display: block;
+    }
+
+    .dropdown-arrow, .submenu-arrow {
+         font-size: 10px;
+    }
+
+    .dropdown-content a, .submenu-content a {
+        display: block;
+        padding: 8px 16px;
+        color: #333;
+        text-decoration: none;
+    }
+
+    .dropdown-content a:hover, .submenu-content a:hover {
+        background: #f5f5f5;
+    }
+
+
+
+.mainone h1{
+    font-size: 50px;
+    font-family: "Nunito", sans-serif;
+    font-weight:bold;
+  
+    margin-top: 112px;
+    margin-bottom: 14px;
+    padding: 58px;
+    line-height: 64px;
+
+
+}
+
+.lorem {
+    margin-left: 68px;
+    margin-top: -50px;
+    max-width: 600px;
+    color: #6c757d;
+}
+
+.lorem p {
+    font-size: 15px;
+    font-weight: lighter;
+    line-height: 1.6;
+}
+
+.started button {
+    background-color: rgb(64, 133, 253);
+    color: white;
+    font-size: 18px;
+    margin: 77px;
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-family: "Nunito", sans-serif;
+    box-shadow: 7px 16px 41px 0px rgb(179, 182, 182);
+    transition: all 0.3s ease;
+}
+
+.started button:hover {
+    box-shadow: 7px 16px 41px 0px rgb(64, 133, 253);
+    transform: translateY(-5px);
+}
+
+
+
+.image1 img{
+    width: 48%;
+    height: 80%;
+    position: absolute;
+    top: 100px;
+    right: 35px;
+}
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+}
+
+.container .section2 h1{
+
+    font-size:50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 50%;
+
+}
+
+.section2 p{
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #6c757d;
+    margin-top: 10px;
+    line-height: 1.6;
+    padding: 30px 10px 3px 1px;
+    font-weight: lighter;
+    
+
+}
+
+.Cards{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 27px;
+    padding: 40px;
+    margin-top: 28px;
+
+
+
+}
+
+
+
+.card{
+
+    background-color: #bac9d563;
+    color: #6c757d;
+    padding: 30px;
+    width: 300px;
+    height: 170px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+
+}
+
+.card:hover{
+    
+
+   background-color: rgb(90, 92, 237);
+    transform: translateY(-17px);
+    
+}
+.card:hover h2 {
+    color: #ffffff; 
+}
+
+.card:hover p {
+    color:#c2d1de; 
+}
+
+.card:hover .learn-more {
+    color: #ffffff;
+}
+
+
+
+.card h2{
+
+    margin-bottom:28px ;
+    font-family: "Nunito", sans-serif;
+    color: black;
+    font-weight: lighter;
+    margin-top: -49px;
+    
+
+
+
+}
+
+.card p{
+    margin-bottom: 20px;
+    color:#6c757d;
+    line-height: 1.6;
+}
+
+.card i.fa-solid {
+
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 81px;
+}
+
+
+
+.learn-more{
+
+    text-decoration: none;
+    font-family: "Nunito", sans-serif;
+    color: rgb(64, 133, 253);
+    display:flex;
+    justify-content: center;
+    padding-right: 55px;
+    transition: background-color 0.3s;
+
+}
+
+.learn-more:hover{
+    text-decoration:underline;
+}
+
+
+
+
+
+.Cards1{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 27px;
+    padding: 40px;
+    margin-top: 100px;
+
+
+
+}
+
+
+
+.card1{
+
+    background-color: #bac9d563;
+    color: #6c757d;
+    padding: 30px;
+    width: 300px;
+    height: 170px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+
+}
+
+.card1:hover{
+    
+
+   background-color: rgb(90, 92, 237);
+    transform: translateY(-17px);
+    
+}
+.card1:hover h2 {
+    color: #ffffff; 
+}
+
+.card1:hover p {
+    color:#c2d1de; 
+}
+
+.card1:hover .learn-more {
+    color: #ffffff;
+}
+
+
+
+.card1 h2{
+
+    margin-bottom:28px ;
+    font-family: "Nunito", sans-serif;
+    color: black;
+    font-weight: lighter;
+    margin-top: -49px;
+    
+
+
+
+}
+
+.card1 p{
+    margin-bottom: 20px;
+    color:#6c757d;
+    line-height: 1.6;
+}
+
+.card1 i.fa-solid {
+
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 81px;
+}
+
+
+
+.learn-more{
+
+    text-decoration: none;
+    font-family: "Nunito", sans-serif;
+    color: rgb(64, 133, 253);
+    display:flex;
+    justify-content: center;
+    padding-right: 55px;
+    transition: background-color 0.3s;
+
+}
+
+.learn-more:hover{
+    text-decoration:underline;
+}
+
+
+
+.container1 {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; 
+    gap: 20px;
+}
+
+.card3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 410px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    margin: 170px 150px;
+}
+
+.para h1{
+    font-size: 43px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 24px;
+
+
+}
+
+.para p{
+    font-size: 17px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 21px;
+    line-height: 1.6;
+    color: #6c757d;
+}
+
+
+
+.picture {
+    position: relative;
+    height: 400px;
+}
+
+.picture img {
+    position: relative;
+    bottom: 400px;
+    left: 30px;
+    width: 50%;
+}
+
+.conta{
+    display: flex;
+    justify-content: flex-end;
+    text-align: center;
+}
+
+.card6{
+    
+    background-color:#ffffff;
+    color: black;
+    width: 412px;
+    position: absolute;
+    top: 2150px;
+    right: 150px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+     border-left: 9px solid #007bff;
+
+    
+}
+
+.card6 h4{
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.card6 h3{
+    font-size: 16px;
+    padding-bottom: 19px;
+    padding-right:  108px;
+}
+
+.card6 p{
+    font-size: 15px;
+    font-weight: lighter;
+    color: #6c757d;
+}
+
+.section4 .imagesec{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.imagesec{
+    position: relative;
+    height: 450px;
+}
+.imagesec img{
+    position: relative;
+    width:  50%;
+    bottom: 128px;
+}
+
+.section4 .profile{
+    background-color: #ffffff;
+    color: black;
+    width: 33%;
+    height: 202px;
+    margin: -448px 0px 55px 69px;
+}
+
+.profile h1{
+    font-size: 33px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 24px;
+
+
+}
+
+
+.profile p{
+     font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 21px;
+    line-height: 1.6;
+    color: #6c757d;
+}
+
+.otherprofile{
+
+    
+    
+    background-color:#ffffff;
+    color: black;
+    width: 412px;
+    position: absolute;
+    top: 2955px;
+    left: 75px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+     border-left: 9px solid #007bff;
+
+}
+
+footer{
+    background-image: url("./hero_1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    display: flex;
+    justify-content: center;
+    height: 1200px;
+    position: relative;
+
+}
+
+footer::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+     opacity: 0.7;
+    background-color: #00bcd4;
+    z-index: 10;
+}
+
+.container43{
+    width: 400px;
+    margin: 28px;
+    z-index: 20;
+}
+
+.contact  h2{
+
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0 3px 89px 19px;
+
+
+}
+
+.form1{
+    background-color: #ffffff;
+    width:  150%;
+    height: 1000px;
+    margin-left: -41px;
+    color: #000000;
+}
+
+.form1 h3{
+    font-size: 29px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 6px 28px 28px 23px;
+    padding-top: 25px;
+
+
+
+}
+
+.form1 label{
+    font-size: 25px;
+    display: inline-block;
+    
+  margin: 17px 29px 9px;
+}
+
+.form1 input,.form1 textarea{
+    
+  width: 80%;
+  padding: 9px;
+  border: none;
+  border-radius: 2px;
+  margin-bottom: 21px;
+  border: 1px solid black;
+  margin-left: 30px;
+}
+
+.form1 textarea{
+    height: 100px;
+}
+
+.button button {
+
+    background-color:#007bff;
+    color:  white;
+
+    height: 50px;
+    width: 150px;
+    margin-top: 50px;
+
+    border-radius: 30px;
+    border: none;
+    font-size: 17px;
+    margin-left: 20px;
+    box-shadow: 0px 8px 17px 0px black;
+    transition: all  0.3s ease;
+
+}
+
+.button button:hover {
+    
+    transform: translateY(-10px);
+    background-color: aqua;
+    color: black;
+}
+
+.footer-bottom {
+  margin-top: 257px;
+  font-size: 20px;
+  background-color: white;
+  color: black;
+  height: 93px;
+  width: 100%;
+}
+
+.footer-bottom .hh{
+    position: relative;
+    bottom: 57px;
+    left: 32px;
+
+}
+
+.social-icons{
+
+    margin-bottom: 70px;
+
+}
+
+.social-icons i {
+
+    font-size: 20px;
+    padding: 10px;
+    position: relative;
+    left: 95px;
+    bottom: 10px;
+    transition: transform 0.3s, color 0.3s;
+    cursor: pointer;
+}
+.social-icons i:hover {
+  transform: scale(1.2);
+}
+
+.fa-facebook:hover {
+  color: #4283d9; 
+}
+
+.fa-instagram:hover {
+  color: #ad0020; 
+}
+
+.fa-twitter:hover {
+  color: #0f98ec; 
+}
+
+.fa-linkedin:hover {
+  color: #2790c8; 
+}
+
+.fa-square-snapchat:hover {
+  color: #f0ed66; 
+}
